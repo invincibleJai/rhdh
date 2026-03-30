@@ -4,6 +4,7 @@ import { userSettingsTranslationRef } from '@backstage/plugin-user-settings/alph
 export const userSettingsTranslations = createTranslationResource({
   ref: userSettingsTranslationRef,
   translations: {
+    ar: () => import('./user-settings-ar'),
     de: () => import('./user-settings-de'),
     en: () => import('./user-settings-en'),
     es: () => import('./user-settings-es'),

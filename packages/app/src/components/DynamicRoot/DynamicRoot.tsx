@@ -54,6 +54,7 @@ import { MenuIcon } from '../Root/MenuIcon';
 import CommonIcons from './CommonIcons';
 import defaultAppComponents from './defaultAppComponents';
 import Loader from './Loader';
+import { RtlSpikeThemeProvider } from './RtlSpikeThemeProvider';
 
 export type RemotePlugins = {
   [scope: string]: {
@@ -608,6 +609,7 @@ export const DynamicRoot = ({
         themes: [...filteredStaticThemes, ...dynamicThemeProviders],
         components: {
           ...defaultAppComponents,
+          ThemeProvider: RtlSpikeThemeProvider,
           ...(signInPage && {
             SignInPage: signInPage,
           }),

@@ -24,6 +24,7 @@ import { rhdhTranslationRef } from './ref';
 export const rhdhTranslations = createTranslationResource({
   ref: rhdhTranslationRef,
   translations: {
+    ar: () => import('./ar') as any,
     de: () => import('./de') as any,
     es: () => import('./es') as any,
     fr: () => import('./fr') as any,
